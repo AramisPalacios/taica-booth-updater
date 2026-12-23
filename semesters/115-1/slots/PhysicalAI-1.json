@@ -1,0 +1,820 @@
+{
+  "map": "HyuGeM0i4WAcHAJH93Bgc",
+  "layout": "campus",
+  "slots": [
+    {
+      "slot": 1,
+      "code": "1",
+      "building": "West Wing",
+      "tv": "HMZt",
+      "board": "j7uW",
+      "link": [
+        12,
+        9
+      ]
+    },
+    {
+      "slot": 2,
+      "code": "2",
+      "building": "West Wing",
+      "tv": "mRr6",
+      "board": "7aNm",
+      "link": [
+        19,
+        9
+      ]
+    },
+    {
+      "slot": 3,
+      "code": "3",
+      "building": "West Wing",
+      "tv": "nJvp",
+      "board": "0-04",
+      "link": [
+        26,
+        9
+      ]
+    },
+    {
+      "slot": 4,
+      "code": "4",
+      "building": "West Wing",
+      "tv": "z2L5",
+      "board": "uFau",
+      "link": [
+        33,
+        9
+      ]
+    },
+    {
+      "slot": 5,
+      "code": "5",
+      "building": "West Wing",
+      "tv": "_PzJ",
+      "board": "J1xr",
+      "link": [
+        12,
+        22
+      ]
+    },
+    {
+      "slot": 6,
+      "code": "6",
+      "building": "West Wing",
+      "tv": "fn55",
+      "board": "3PE_",
+      "link": [
+        19,
+        22
+      ]
+    },
+    {
+      "slot": 7,
+      "code": "7",
+      "building": "West Wing",
+      "tv": "Um85",
+      "board": "ZL9B",
+      "link": [
+        26,
+        22
+      ]
+    },
+    {
+      "slot": 8,
+      "code": "8",
+      "building": "West Wing",
+      "tv": "UVH2",
+      "board": "9a6F",
+      "link": [
+        33,
+        22
+      ]
+    },
+    {
+      "slot": 9,
+      "code": "9",
+      "building": "West Wing",
+      "tv": "Uap7",
+      "board": "torf",
+      "link": [
+        45,
+        13
+      ]
+    },
+    {
+      "slot": 10,
+      "code": "10",
+      "building": "West Wing",
+      "tv": "zayr",
+      "board": "tNK1",
+      "link": [
+        45,
+        20
+      ]
+    },
+    {
+      "slot": 11,
+      "code": "11",
+      "building": "West Wing",
+      "tv": "fgd8",
+      "board": "R-Vt",
+      "link": [
+        45,
+        27
+      ]
+    },
+    {
+      "slot": 12,
+      "code": "12",
+      "building": "West Wing",
+      "tv": "05ID",
+      "board": "NVy4",
+      "link": [
+        59,
+        13
+      ]
+    },
+    {
+      "slot": 13,
+      "code": "13",
+      "building": "West Wing",
+      "tv": "KBnQ",
+      "board": "4wIz",
+      "link": [
+        59,
+        20
+      ]
+    },
+    {
+      "slot": 14,
+      "code": "14",
+      "building": "West Wing",
+      "tv": "oaop",
+      "board": "9aqq",
+      "link": [
+        59,
+        27
+      ]
+    },
+    {
+      "slot": 15,
+      "code": "15",
+      "building": "West Wing",
+      "tv": "0jal",
+      "board": "AYe-",
+      "link": [
+        12,
+        45
+      ]
+    },
+    {
+      "slot": 16,
+      "code": "16",
+      "building": "West Wing",
+      "tv": "vd6A",
+      "board": "l7RW",
+      "link": [
+        19,
+        45
+      ]
+    },
+    {
+      "slot": 17,
+      "code": "17",
+      "building": "West Wing",
+      "tv": "luXF",
+      "board": "85sR",
+      "link": [
+        26,
+        45
+      ]
+    },
+    {
+      "slot": 18,
+      "code": "18",
+      "building": "West Wing",
+      "tv": "zo7j",
+      "board": "pVY2",
+      "link": [
+        33,
+        45
+      ]
+    },
+    {
+      "slot": 19,
+      "code": "19",
+      "building": "West Wing",
+      "tv": "SscR",
+      "board": "_bIz",
+      "link": [
+        47,
+        45
+      ]
+    },
+    {
+      "slot": 20,
+      "code": "20",
+      "building": "West Wing",
+      "tv": "yV6z",
+      "board": "ipI0",
+      "link": [
+        54,
+        45
+      ]
+    },
+    {
+      "slot": 21,
+      "code": "21",
+      "building": "West Wing",
+      "tv": "lQKF",
+      "board": "2CTD",
+      "link": [
+        61,
+        45
+      ]
+    },
+    {
+      "slot": 22,
+      "code": "22",
+      "building": "East Wing",
+      "tv": "FHn8",
+      "board": "BnSI",
+      "link": [
+        146,
+        9
+      ]
+    },
+    {
+      "slot": 23,
+      "code": "23",
+      "building": "East Wing",
+      "tv": "8XgW",
+      "board": "Yu_Z",
+      "link": [
+        153,
+        9
+      ]
+    },
+    {
+      "slot": 24,
+      "code": "24",
+      "building": "East Wing",
+      "tv": "zoEr",
+      "board": "ILPM",
+      "link": [
+        160,
+        9
+      ]
+    },
+    {
+      "slot": 25,
+      "code": "25",
+      "building": "East Wing",
+      "tv": "0S3m",
+      "board": "PH3t",
+      "link": [
+        167,
+        9
+      ]
+    },
+    {
+      "slot": 26,
+      "code": "26",
+      "building": "East Wing",
+      "tv": "KbGD",
+      "board": "6kk-",
+      "link": [
+        146,
+        22
+      ]
+    },
+    {
+      "slot": 27,
+      "code": "27",
+      "building": "East Wing",
+      "tv": "zXWP",
+      "board": "Oud9",
+      "link": [
+        153,
+        22
+      ]
+    },
+    {
+      "slot": 28,
+      "code": "28",
+      "building": "East Wing",
+      "tv": "fGgL",
+      "board": "ad7S",
+      "link": [
+        160,
+        22
+      ]
+    },
+    {
+      "slot": 29,
+      "code": "29",
+      "building": "East Wing",
+      "tv": "iKgn",
+      "board": "U9KZ",
+      "link": [
+        167,
+        22
+      ]
+    },
+    {
+      "slot": 30,
+      "code": "30",
+      "building": "East Wing",
+      "tv": "Y8HB",
+      "board": "A1yX",
+      "link": [
+        129,
+        13
+      ]
+    },
+    {
+      "slot": 31,
+      "code": "31",
+      "building": "East Wing",
+      "tv": "vdmA",
+      "board": "j4b4",
+      "link": [
+        129,
+        20
+      ]
+    },
+    {
+      "slot": 32,
+      "code": "32",
+      "building": "East Wing",
+      "tv": "e54a",
+      "board": "LSZq",
+      "link": [
+        129,
+        27
+      ]
+    },
+    {
+      "slot": 33,
+      "code": "33",
+      "building": "East Wing",
+      "tv": "BTIO",
+      "board": "XWBk",
+      "link": [
+        115,
+        13
+      ]
+    },
+    {
+      "slot": 34,
+      "code": "34",
+      "building": "East Wing",
+      "tv": "700j",
+      "board": "mo4b",
+      "link": [
+        115,
+        20
+      ]
+    },
+    {
+      "slot": 35,
+      "code": "35",
+      "building": "East Wing",
+      "tv": "Tw02",
+      "board": "wM80",
+      "link": [
+        115,
+        27
+      ]
+    },
+    {
+      "slot": 36,
+      "code": "36",
+      "building": "East Wing",
+      "tv": "X9GQ",
+      "board": "jOQw",
+      "link": [
+        146,
+        45
+      ]
+    },
+    {
+      "slot": 37,
+      "code": "37",
+      "building": "East Wing",
+      "tv": "T-7f",
+      "board": "1H80",
+      "link": [
+        153,
+        45
+      ]
+    },
+    {
+      "slot": 38,
+      "code": "38",
+      "building": "East Wing",
+      "tv": "0iOU",
+      "board": "XXBQ",
+      "link": [
+        160,
+        45
+      ]
+    },
+    {
+      "slot": 39,
+      "code": "39",
+      "building": "East Wing",
+      "tv": "Gklu",
+      "board": "BOX8",
+      "link": [
+        167,
+        45
+      ]
+    },
+    {
+      "slot": 40,
+      "code": "40",
+      "building": "East Wing",
+      "tv": "gmIw",
+      "board": "_buV",
+      "link": [
+        118,
+        45
+      ]
+    },
+    {
+      "slot": 41,
+      "code": "41",
+      "building": "East Wing",
+      "tv": "KTQj",
+      "board": "XPQf",
+      "link": [
+        125,
+        45
+      ]
+    },
+    {
+      "slot": 42,
+      "code": "42",
+      "building": "East Wing",
+      "tv": "6uI0",
+      "board": "fEU4",
+      "link": [
+        132,
+        45
+      ]
+    },
+    {
+      "slot": 43,
+      "code": "43",
+      "building": "West Hall",
+      "tv": "mvK8",
+      "board": "sQ7l",
+      "link": [
+        12,
+        70
+      ]
+    },
+    {
+      "slot": 44,
+      "code": "44",
+      "building": "West Hall",
+      "tv": "PGNT",
+      "board": "F5cb",
+      "link": [
+        19,
+        70
+      ]
+    },
+    {
+      "slot": 45,
+      "code": "45",
+      "building": "West Hall",
+      "tv": "3PG1",
+      "board": "cRK7",
+      "link": [
+        26,
+        70
+      ]
+    },
+    {
+      "slot": 46,
+      "code": "46",
+      "building": "West Hall",
+      "tv": "CI98",
+      "board": "Oygj",
+      "link": [
+        9,
+        81
+      ]
+    },
+    {
+      "slot": 47,
+      "code": "47",
+      "building": "West Hall",
+      "tv": "mlNr",
+      "board": "_3Zn",
+      "link": [
+        9,
+        88
+      ]
+    },
+    {
+      "slot": 48,
+      "code": "48",
+      "building": "West Hall",
+      "tv": "Ebjt",
+      "board": "9GiW",
+      "link": [
+        41,
+        70
+      ]
+    },
+    {
+      "slot": 49,
+      "code": "49",
+      "building": "West Hall",
+      "tv": "nqBt",
+      "board": "rZNZ",
+      "link": [
+        48,
+        70
+      ]
+    },
+    {
+      "slot": 50,
+      "code": "50",
+      "building": "West Hall",
+      "tv": "PRVR",
+      "board": "9xgd",
+      "link": [
+        55,
+        70
+      ]
+    },
+    {
+      "slot": 51,
+      "code": "51",
+      "building": "West Hall",
+      "tv": "lT7T",
+      "board": "WJQb",
+      "link": [
+        53,
+        81
+      ]
+    },
+    {
+      "slot": 52,
+      "code": "52",
+      "building": "West Hall",
+      "tv": "3oLG",
+      "board": "BsXm",
+      "link": [
+        53,
+        88
+      ]
+    },
+    {
+      "slot": 53,
+      "code": "53",
+      "building": "East Hall",
+      "tv": "sc15",
+      "board": "eTCJ",
+      "link": [
+        124,
+        70
+      ]
+    },
+    {
+      "slot": 54,
+      "code": "54",
+      "building": "East Hall",
+      "tv": "K-XK",
+      "board": "0dYw",
+      "link": [
+        131,
+        70
+      ]
+    },
+    {
+      "slot": 55,
+      "code": "55",
+      "building": "East Hall",
+      "tv": "EKJr",
+      "board": "g9pb",
+      "link": [
+        138,
+        70
+      ]
+    },
+    {
+      "slot": 56,
+      "code": "56",
+      "building": "East Hall",
+      "tv": "gdzl",
+      "board": "f6-f",
+      "link": [
+        121,
+        81
+      ]
+    },
+    {
+      "slot": 57,
+      "code": "57",
+      "building": "East Hall",
+      "tv": "G_7B",
+      "board": "Nvx0",
+      "link": [
+        121,
+        88
+      ]
+    },
+    {
+      "slot": 58,
+      "code": "58",
+      "building": "East Hall",
+      "tv": "9_-V",
+      "board": "RkDW",
+      "link": [
+        153,
+        70
+      ]
+    },
+    {
+      "slot": 59,
+      "code": "59",
+      "building": "East Hall",
+      "tv": "c0as",
+      "board": "rEAz",
+      "link": [
+        160,
+        70
+      ]
+    },
+    {
+      "slot": 60,
+      "code": "60",
+      "building": "East Hall",
+      "tv": "HuUq",
+      "board": "vfZx",
+      "link": [
+        167,
+        70
+      ]
+    },
+    {
+      "slot": 61,
+      "code": "61",
+      "building": "East Hall",
+      "tv": "sb6y",
+      "board": "UQOs",
+      "link": [
+        165,
+        81
+      ]
+    },
+    {
+      "slot": 62,
+      "code": "62",
+      "building": "East Hall",
+      "tv": "h_c2",
+      "board": "pfAf",
+      "link": [
+        165,
+        88
+      ]
+    },
+    {
+      "slot": 63,
+      "code": "63",
+      "building": "Centre Gallery",
+      "tv": "lXsy",
+      "board": "nch2",
+      "link": [
+        79,
+        24
+      ]
+    },
+    {
+      "slot": 64,
+      "code": "64",
+      "building": "Centre Gallery",
+      "tv": "uxMR",
+      "board": "poN0",
+      "link": [
+        86,
+        24
+      ]
+    },
+    {
+      "slot": 65,
+      "code": "65",
+      "building": "Centre Gallery",
+      "tv": "aZIt",
+      "board": "4-Yj",
+      "link": [
+        93,
+        24
+      ]
+    },
+    {
+      "slot": 66,
+      "code": "66",
+      "building": "Centre Gallery",
+      "tv": "1Awt",
+      "board": "CnaD",
+      "link": [
+        100,
+        24
+      ]
+    },
+    {
+      "slot": 67,
+      "code": "67",
+      "building": "Centre Gallery",
+      "tv": "mbY5",
+      "board": "UDoR",
+      "link": [
+        79,
+        37
+      ]
+    },
+    {
+      "slot": 68,
+      "code": "68",
+      "building": "Centre Gallery",
+      "tv": "xfzA",
+      "board": "_opT",
+      "link": [
+        86,
+        37
+      ]
+    },
+    {
+      "slot": 69,
+      "code": "69",
+      "building": "Centre Gallery",
+      "tv": "cSCj",
+      "board": "ykx0",
+      "link": [
+        93,
+        37
+      ]
+    },
+    {
+      "slot": 70,
+      "code": "70",
+      "building": "Centre Gallery",
+      "tv": "n0c5",
+      "board": "EYQv",
+      "link": [
+        100,
+        37
+      ]
+    },
+    {
+      "slot": 71,
+      "code": "71",
+      "building": "Centre Studio",
+      "tv": "6gmc",
+      "board": "Kxv2",
+      "link": [
+        79,
+        58
+      ]
+    },
+    {
+      "slot": 72,
+      "code": "72",
+      "building": "Centre Studio",
+      "tv": "aPMt",
+      "board": "FBHF",
+      "link": [
+        86,
+        58
+      ]
+    },
+    {
+      "slot": 73,
+      "code": "73",
+      "building": "Centre Studio",
+      "tv": "hiua",
+      "board": "rN7y",
+      "link": [
+        93,
+        58
+      ]
+    },
+    {
+      "slot": 74,
+      "code": "74",
+      "building": "Centre Studio",
+      "tv": "xA6K",
+      "board": "gzm7",
+      "link": [
+        100,
+        58
+      ]
+    }
+  ]
+}

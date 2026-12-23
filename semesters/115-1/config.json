@@ -1,0 +1,40 @@
+{
+  "semester": "115-1",
+  "courses": [
+    {
+      "key": "PhysicalAI-1",
+      "course_en": "Physical AI",
+      "enrolled": 347,
+      "space": "Zou5k3jC2Aaaylki/TAICA 115-PhysicalAI-1",
+      "copied_from": "a4OmoHqC9b13ekma/TAICA 114-DataMining-1",
+      "showcase_map": "HyuGeM0i4WAcHAJH93Bgc",
+      "other_maps": [
+        "MVDb4zmmrtxY31arhzLqP",
+        "blank"
+      ],
+      "groups": [
+        0,
+        null
+      ],
+      "label_offset": [
+        -1,
+        2
+      ],
+      "link_offset": [
+        3,
+        1
+      ],
+      "order": "group",
+      "label_color": "#1F2340",
+      "directory_title": "115-1 Physical AI",
+      "exhibition_recipe": "semesters/115-1/build_pai_h.py",
+      "label_lines": 2,
+      "label_size": 80,
+      "label_width": 4
+    }
+  ],
+  "form": {
+    "responses_csv": "semesters/115-1/responses.csv"
+  },
+  "_comment": "groups: [first, last] group numbers shown in this space (null = no limit); group n goes to slot n - first + 1. label_offset: group label position relative to the TV. link_offset: position of the computer that carries the optional interactive-project link, relative to the TV (right of the whiteboard, or left of the TV in Physical AI); a slot's own \"link\": [x, y] overrides it. hall_name and campus_door: how the booth directory of a course with two halls names the other hall and its door on the campus. hall_map_drive_id: the Drive file of halls/<KEY>/hall-map.png (tools/hall_map.py place)."
+}

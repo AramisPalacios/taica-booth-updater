@@ -1,0 +1,12 @@
+# secrets
+.env
+
+# made on each run: map copies, backups, and files with students' answers
+maps/
+.gather/
+backups/
+semesters/*/responses.csv
+semesters/*/links.csv
+semesters/*/assignments.csv
+
+__pycache__/
